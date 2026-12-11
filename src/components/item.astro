@@ -1,0 +1,16 @@
+---
+interface Props {
+	title: string;
+}
+
+const props = Astro.props;
+---
+
+<div>
+  <div class="flex items-center justify-between">
+    <h3 class="not-prose text-lg font-medium">{props.title}</h3>
+    <slot name="meta" />
+  </div>
+
+  <slot />
+</div>

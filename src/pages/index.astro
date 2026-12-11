@@ -7,6 +7,7 @@ import {
   LinkedinLogoIcon,
   PhoneIcon,
 } from "@phosphor-icons/react";
+import Item from "@/components/item.astro";
 import Link from "@/components/link.astro";
 import Section from "@/components/section.astro";
 import Skill from "@/components/skill.astro";
@@ -20,9 +21,7 @@ import TimeRange from "@/components/time-range.astro";
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Abdullah Ahmad — CV</title>
   </head>
-  <body
-    class="container max-w-2xl prose prose-hr:mb-6 prose-hr:border-foreground"
-  >
+  <body class="container max-w-2xl prose prose-hr:mb-6 prose-hr:border-foreground">
     <div class="pt-8">
       <h1 class="mb-0">Abdullah Ahmad</h1>
       <p class="text-xl">Web Developer</p>
@@ -65,59 +64,34 @@ import TimeRange from "@/components/time-range.astro";
       <ul>
         <li>
           Soft Skills:
-          <Skill>Presentation</Skill>
-          /
-          <Skill>Time Management</Skill>
+          <Skill>Presentation</Skill>/<Skill>Time Management</Skill>
         </li>
         <li>
           Programming Languages:
-          <Skill>JavaScript</Skill>
-          /
-          <Skill>Go</Skill>
-          /
-          <Skill>Java</Skill>
-          /
+          <Skill>JavaScript</Skill>/<Skill>Go</Skill>/<Skill>Java</Skill>/
           <Skill>PHP</Skill>
         </li>
         <li>
           Frontend:
-          <Skill>React</Skill>
-          /
-          <Skill>Tailwind CSS</Skill>
+          <Skill>React</Skill>/<Skill>Tailwind CSS</Skill>
         </li>
         <li>
           Backend:
-          <Skill>Node.js</Skill>
-          /
-          <Skill>Next.js</Skill>
-          /
-          <Skill>Laravel</Skill>
+          <Skill>Node.js</Skill>/<Skill>Next.js</Skill>/<Skill>Laravel</Skill>
         </li>
         <li>
           Databases:
-          <Skill>SQLite</Skill>
-          /
-          <Skill>SQL Server</Skill>
-          /
-          <Skill>MongoDB</Skill>
+          <Skill>SQLite</Skill>/<Skill>SQL Server</Skill>/<Skill>MongoDB</Skill>
         </li>
         <li>
           Testing:
-          <Skill>Selenium</Skill>
-          /
-          <Skill>Playwright</Skill>
-          /
-          <Skill>Cypress</Skill>
-          /
-          <Skill>Postman</Skill>
-          /
+          <Skill>Selenium</Skill>/<Skill>Playwright</Skill>/
+          <Skill>Cypress</Skill>/<Skill>Postman</Skill>/
           <Skill>RestAssured</Skill>
         </li>
         <li>
           Tools/Other:
-          <Skill>Linux</Skill>
-          /
-          <Skill>Git</Skill>
+          <Skill>Linux</Skill>/<Skill>Git</Skill>
         </li>
       </ul>
     </Section>
@@ -178,46 +152,39 @@ import TimeRange from "@/components/time-range.astro";
 
     <Section title="Projects">
       <div class="space-y-8">
-        <TimeRange title="Weather App" from="September 2025" hideTo>
+        <Item title="Weather App">
           <p>
             Built an app that displays real-time weather info for selected
             cities (temperature, wind speed, humidity, and precipitation) with
-            customizable measurement units and hourly forecasts. It uses
-            the Open-Meteo API for accurate data retrieval and is built with
+            customizable measurement units and hourly forecasts. It uses the
+            Open-Meteo API for accurate data retrieval and is built with
             Tailwind CSS, React, and TanStack Query.
           </p>
 
           <p>
-            Demo: <a href="https://bdocoder-weather-app.vercel.app"
-              >https://bdocoder-weather-app.vercel.app</a
-            >
+            Demo:{" "}
+            <a href="https://bdocoder-weather-app.vercel.app">
+              https://bdocoder-weather-app.vercel.app
+            </a>
           </p>
-        </TimeRange>
+        </Item>
 
-        <TimeRange
-          title="Swag Labs Automation Testing"
-          from="July 2025"
-          to="August 2025"
-        >
+        <Item title="Swag Labs Automation Testing">
           <p>
             Developed end-to-end tests for the Swag Labs demo site using
             Selenium WebDriver and TestNG. Covered workflows like login,
             sorting, cart management, and checkout.
           </p>
-        </TimeRange>
+        </Item>
 
-        <TimeRange
-          title="PocketBase API Testing"
-          from="July 2025"
-          to="August 2025"
-        >
+        <Item title="PocketBase API Testing">
           <p>
             Created and executed API test scenarios for a PocketBase backend
             using Postman and RestAssured. Designed requests for CRUD
             operations, authentication, and edge-case handling. Focused on clean
             structure and reusable test logic.
           </p>
-        </TimeRange>
+        </Item>
       </div>
     </Section>
 
@@ -248,9 +215,7 @@ import TimeRange from "@/components/time-range.astro";
 
     <Section title="Languages">
       <div class="flex gap-2">
-        <span>Arabic</span>
-        -
-        <span>English</span>
+        <span>Arabic</span>-<span>English</span>
       </div>
     </Section>
   </body>
