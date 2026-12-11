@@ -16,6 +16,7 @@ const props = Astro.props;
     <span>{props.from}</span>
     {props.hideTo ? null : (
       <>
+        {" "}
         — <span>{props.to ?? "Present"}</span>
       </>
     )}
