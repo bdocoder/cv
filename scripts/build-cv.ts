@@ -1,10 +1,12 @@
 import { mkdir } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { cwd } from "node:process";
-import { preview } from "astro";
+import { build, preview } from "astro";
 import { chromium } from "playwright";
 
 const outputPath = join(cwd(), "public", "cv.pdf");
+
+await build({ logLevel: "warn" });
 
 const server = await preview({
 	root: ".",
