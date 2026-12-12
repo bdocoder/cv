@@ -18,7 +18,6 @@ then open `http://localhost:4321` in a web browser.
 You can generate a PDF version by running:
 
 ```sh
-npm run build
 npm run build:cv
 ```
 
