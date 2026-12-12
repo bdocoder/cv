@@ -25,7 +25,7 @@ await page.emulateMedia({ media: "print" });
 await mkdir(dirname(outputPath), { recursive: true });
 await page.pdf({
 	path: outputPath,
-	width: 1080,
+	format: "A4",
 	margin: {
 		top: 24,
 	},
