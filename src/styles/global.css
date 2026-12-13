@@ -24,3 +24,11 @@
 @utility text-link {
 	@apply flex gap-2 items-center mb-3 text-muted;
 }
+
+@utility item {
+	@apply mt-8;
+}
+
+.item h3 {
+	@apply text-lg font-semibold;
+}
