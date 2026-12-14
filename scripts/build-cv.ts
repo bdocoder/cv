@@ -4,7 +4,7 @@ import { cwd } from "node:process";
 import { build, preview } from "astro";
 import { chromium } from "playwright";
 
-const outputPath = join(cwd(), "public", "cv.pdf");
+const outputPath = join(cwd(), "public", "Abdullah_Ahmad_Resume.pdf");
 
 await build({ logLevel: "warn" });
 

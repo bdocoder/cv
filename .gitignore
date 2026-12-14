@@ -23,6 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 
-public/cv.pdf
+public/Abdullah_Ahmad_Resume.pdf
 
 .astro
