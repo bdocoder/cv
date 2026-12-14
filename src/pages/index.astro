@@ -10,7 +10,6 @@ import {
 import Item from "@/components/item.astro";
 import Link from "@/components/link.astro";
 import Section from "@/components/section.astro";
-import Skill from "@/components/skill.astro";
 import TimeRange from "@/components/time-range.astro";
 ---
 
@@ -23,76 +22,59 @@ import TimeRange from "@/components/time-range.astro";
   </head>
   <body class="container max-w-2xl prose print:prose-sm">
     <div class="pt-8">
-      <h1 class="mb-0">Abdullah Ahmad</h1>
-      <p class="text-xl">Web Developer</p>
-      <div>
-        <span class="text-link">
-          <GlobeIcon className="size-5" />
-          <span>Fayyum, Egypt — Available to relocate</span>
-        </span>
-        <Link
-          icon={EnvelopeSimpleIcon}
-          href="mailto:bdocoder@gmail.com"
-          ariaLabel="email"
-        >
-          bdocoder@gmail.com
-        </Link>
-        <Link icon={PhoneIcon} href="tel:+201001004759" ariaLabel="phone">
-          +20 100 100 4759
-        </Link>
-        <Link
-          icon={GithubLogoIcon}
-          href="https://github.com/bdocoder"
-          ariaLabel="github"
-        />
-        <Link
-          icon={LinkedinLogoIcon}
-          href="https://linkedin.com/in/bdocoder"
-          ariaLabel="linkedin"
-        />
-      </div>
+      <h1 class="mb-0! print:text-xl">Abdullah Ahmad</h1>
+      <p class="mt-0! mb-0! text-xl print:text-sm">Web Developer</p>
+    </div>
+    <div class="mt-4 print:mt-2">
+      <span class="text-link">
+        <GlobeIcon className="size-5" />
+        <span>Fayyum, Egypt — Available to relocate</span>
+      </span>
+      <Link
+        icon={EnvelopeSimpleIcon}
+        href="mailto:bdocoder@gmail.com"
+        ariaLabel="email"
+      >
+        bdocoder@gmail.com
+      </Link>
+      <Link icon={PhoneIcon} href="tel:+201001004759" ariaLabel="phone">
+        +20 100 100 4759
+      </Link>
+      <Link
+        icon={GithubLogoIcon}
+        href="https://github.com/bdocoder"
+        ariaLabel="github"
+      />
+      <Link
+        icon={LinkedinLogoIcon}
+        href="https://linkedin.com/in/bdocoder"
+        ariaLabel="linkedin"
+      />
     </div>
 
     <Section title="Summary">
       <p>
-        I like building web apps that are useful, thoughtful, and easy to use. I
-        enjoy turning ideas into working products and learning as I go.
+        Junior web developer focused on PHP and Laravel, with hands-on
+        full-stack project experience and professional experience in software
+        quality assurance. Applies a testing-minded approach to development,
+        from understanding user workflows to diagnosing issues and validating
+        fixes.
       </p>
     </Section>
 
     <Section title="Skills">
+      <p>Stacks:</p>
       <ul>
-        <li>
-          Soft Skills:
-          <Skill>Presentation</Skill>/<Skill>Time Management</Skill>
-        </li>
-        <li>
-          Programming Languages:
-          <Skill>JavaScript</Skill>/<Skill>Go</Skill>/<Skill>Java</Skill>/
-          <Skill>PHP</Skill>
-        </li>
-        <li>
-          Frontend:
-          <Skill>React</Skill>/<Skill>Tailwind CSS</Skill>
-        </li>
-        <li>
-          Backend:
-          <Skill>Node.js</Skill>/<Skill>Next.js</Skill>/<Skill>Laravel</Skill>
-        </li>
-        <li>
-          Databases:
-          <Skill>SQLite</Skill>/<Skill>SQL Server</Skill>/<Skill>MongoDB</Skill>
-        </li>
-        <li>
-          Testing:
-          <Skill>Selenium</Skill>/<Skill>Playwright</Skill>/
-          <Skill>Cypress</Skill>/<Skill>Postman</Skill>/
-          <Skill>RestAssured</Skill>
-        </li>
-        <li>
-          Tools/Other:
-          <Skill>Linux</Skill>/<Skill>Git</Skill>
-        </li>
+        <li>Laravel</li>
+        <li>Next.js</li>
+      </ul>
+      <p>Familiar with:</p>
+      <ul>
+        <li>Programming Languages: Go, Java</li>
+        <li>Frontend: Tailwind CSS</li>
+        <li>Databases: SQL, SQLite, MongoDB</li>
+        <li>Testing: Playwright, Selenium, Cypress, Postman, REST Assured</li>
+        <li>Other: Git, Linux</li>
       </ul>
     </Section>
 
@@ -104,8 +86,9 @@ import TimeRange from "@/components/time-range.astro";
       >
         <ul>
           <li>
-            Tested an AI-powered Learning Management System (LMS) through
-            end-to-end, manual, and exploratory testing.
+            Tested an AI-powered Learning Management System (LMS) for staff,
+            instructors, and students through end-to-end, manual, and
+            exploratory testing.
           </li>
           <li>
             Designed comprehensive end-to-end test cases covering multiple user
@@ -116,14 +99,15 @@ import TimeRange from "@/components/time-range.astro";
             roles and application portals.
           </li>
           <li>
-            Collaborated with developers to identify, report, and verify defects
-            throughout the development lifecycle.
+            Diagnosed, documented, and communicated defects with developers,
+            then verified fixes throughout the application development
+            lifecycle.
           </li>
         </ul>
       </TimeRange>
     </Section>
 
-    <Section title="Trainings and Internships">
+    <Section title="Training">
       <TimeRange
         title="Software Testing at ITI"
         from="March 2025"
@@ -143,9 +127,9 @@ import TimeRange from "@/components/time-range.astro";
         to="November 2024"
       >
         <p>
-          Gained practical exposure to backend development and system
-          integration, including working with server-side workflows, cloud
-          concepts, and enterprise application communication.
+          Gained practical exposure to backend development, SQL and database
+          workflows, REST API integration, system communication, and cloud
+          concepts for enterprise applications.
         </p>
       </TimeRange>
     </Section>
@@ -154,10 +138,11 @@ import TimeRange from "@/components/time-range.astro";
       <div>
         <Item title="Task Forge">
           <p>
-            Built a project management application with Laravel and React,
-            featuring role-based access, project invitations, ticket tracking,
-            email notifications, and account recovery. Included a temporary
-            demo-account login, user dashboards, and project-level statistics.
+            Built a full-stack project management application with Laravel and
+            React, featuring role-based access, project invitations, ticket
+            tracking, email notifications, and account recovery. Included a
+            temporary demo-account login, user dashboards, and project-level
+            statistics.
           </p>
         </Item>
         <Item title="Weather App">

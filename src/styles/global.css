@@ -11,9 +11,6 @@
 	--color-background: var(--color-neutral-50);
 	--color-foreground: var(--color-neutral-950);
 	--color-muted: var(--color-neutral-900);
-
-	--text-link: 18px;
-	--text-link--line-height: 1;
 }
 
 @layer base {
@@ -38,4 +35,38 @@
 
 .item h3 {
 	@apply text-lg font-semibold;
+}
+
+@media print {
+	body.prose {
+		line-height: 1.4;
+	}
+
+	body.prose > div.pt-8 {
+		padding-top: 0.5rem;
+	}
+
+	body.prose section > h2 {
+		margin-block: 0.8em 0.35em;
+		break-after: avoid-page;
+	}
+
+	body.prose .item {
+		margin-top: 0.75rem;
+		break-inside: avoid-page;
+	}
+
+	body.prose .item h3 {
+		margin-block: 0.5em 0.3em;
+		break-after: avoid-page;
+	}
+
+	body.prose p,
+	body.prose ul {
+		margin-block: 0.35em;
+	}
+
+	body.prose li {
+		margin-block: 0.1em;
+	}
 }
