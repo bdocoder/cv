@@ -20,5 +20,3 @@ You can generate a PDF version by running:
 ```sh
 npm run build:cv
 ```
-
-The file will be generated at `public/cv.pdf`.
